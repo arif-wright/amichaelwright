@@ -13,12 +13,12 @@ export default function manifest(): MetadataRoute.Manifest {
     theme_color: "#050202",
     icons: [
       {
-        src: "/images/author-tree-192.png",
+        src: "/images/author-tree-clear-192.png",
         sizes: "192x192",
         type: "image/png",
       },
       {
-        src: "/images/author-tree-512.png",
+        src: "/images/author-tree-clear-512.png",
         sizes: "512x512",
         type: "image/png",
       },

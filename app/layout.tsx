@@ -60,25 +60,25 @@ export const metadata: Metadata = {
   icons: {
     icon: [
       {
-        url: "/images/author-tree-32.png",
+        url: "/images/author-tree-clear-32.png",
         sizes: "32x32",
         type: "image/png",
       },
       {
-        url: "/images/author-tree-48.png",
+        url: "/images/author-tree-clear-48.png",
         sizes: "48x48",
         type: "image/png",
       },
       {
-        url: "/images/author-tree-512.png",
+        url: "/images/author-tree-clear-512.png",
         sizes: "512x512",
         type: "image/png",
       },
     ],
-    shortcut: "/images/author-tree-32.png",
+    shortcut: "/images/author-tree-clear-32.png",
     apple: [
       {
-        url: "/images/author-tree-180.png",
+        url: "/images/author-tree-clear-180.png",
         sizes: "180x180",
         type: "image/png",
       },
@@ -86,7 +86,7 @@ export const metadata: Metadata = {
     other: [
       {
         rel: "icon",
-        url: "/images/author-tree-512.png",
+        url: "/images/author-tree-clear-512.png",
         sizes: "512x512",
         type: "image/png",
       },

@@ -517,7 +517,6 @@ input:focus-visible {
   height: 64px;
   border-radius: 50%;
   object-fit: contain;
-  background: #0b0d0d;
 }
 .saga-nav {
   display: flex;

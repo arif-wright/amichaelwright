@@ -8,7 +8,7 @@ export default function SiteFooter() {
           <a href="/" className="footer-brand">
             <img
               className="author-logo"
-              src="/images/author-tree-256.webp"
+              src="/images/author-tree-clear-256.webp"
               width="64"
               height="64"
               alt=""

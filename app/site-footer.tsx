@@ -6,9 +6,17 @@ export default function SiteFooter() {
       <div className="content-width footer-inner">
         <div>
           <a href="/" className="footer-brand">
-            {seriesName}
+            <img
+              className="author-logo"
+              src="/images/author-tree-256.webp"
+              width="64"
+              height="64"
+              alt=""
+              loading="lazy"
+            />
+            <span>{authorName}</span>
           </a>
-          <p>Epic dark fantasy by {authorName}</p>
+          <p>{seriesName} · Epic dark fantasy</p>
           <small>
             © {new Date().getFullYear()} {authorName}
           </small>

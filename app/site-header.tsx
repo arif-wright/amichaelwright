@@ -58,9 +58,13 @@ export default function SiteHeader() {
             href="/"
             onClick={() => setOpen(false)}
           >
-            <span className="brand-mark" aria-hidden="true">
-              ✦
-            </span>
+            <img
+              className="author-logo"
+              src="/images/author-tree-256.webp"
+              width="64"
+              height="64"
+              alt=""
+            />
             <span>
               {authorName}
               <small>Author of The Wellspring Saga</small>

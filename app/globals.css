@@ -510,9 +510,14 @@ input:focus-visible {
   text-transform: uppercase;
   margin-top: 4px;
 }
-.brand-mark {
-  font-size: 30px;
-  color: #b99a61;
+.author-logo {
+  display: block;
+  flex: 0 0 auto;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  object-fit: contain;
+  background: #0b0d0d;
 }
 .saga-nav {
   display: flex;
@@ -1032,6 +1037,9 @@ input:focus-visible {
   gap: 25px;
 }
 .footer-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
   font:
     19px var(--font-cinzel),
     Georgia,
@@ -1146,11 +1154,18 @@ input:focus-visible {
   }
 }
 @media (max-width: 1050px) {
+  .author-logo {
+    width: 52px;
+    height: 52px;
+  }
+  .author-wordmark {
+    font-size: 16px;
+  }
   .content-width {
     width: calc(100% - 64px);
   }
   .saga-nav {
-    gap: 19px;
+    gap: 16px;
   }
   .hero-grid {
     gap: 36px;
@@ -1366,8 +1381,9 @@ input:focus-visible {
     font-size: 7px;
     letter-spacing: 0.11em;
   }
-  .brand-mark {
-    font-size: 24px;
+  .author-logo {
+    width: 44px;
+    height: 44px;
   }
   .saga-nav {
     padding-inline: 20px;

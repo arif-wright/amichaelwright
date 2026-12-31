@@ -30,11 +30,23 @@ Books:
   - Amazon: https://a.co/d/0hgvM7v6
   - Description: Book Three of The Wellspring Saga, following The Shattered Pact and The Fracture of Worlds.
 
+- Book 4: The Wound of Ages
+  - Status: Available now
+  - Formats: Kindle
+  - Amazon: https://www.amazon.com/dp/B0HLM26CJX
+  - Description: Book Four of The Wellspring Saga, following The Seam of Gods.
+
+Audiobook:
+
+- The Shattered Pact: cinematic digital-narration edition with sound effects; submitted to Spotify for review. Release date not yet announced.
+- Preview: https://amichaelwright.com/#audiobook
+
 Reading order:
 
 1. The Shattered Pact
 2. The Fracture of Worlds
 3. The Seam of Gods
+4. The Wound of Ages
 
 Newsletter:
 

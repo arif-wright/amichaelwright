@@ -1,6 +1,8 @@
 import {
+  audiobookCover,
   authorImage,
   authorName,
+  bookTitle,
   goodreadsLink,
   series,
   seriesName,
@@ -64,6 +66,18 @@ export default function StructuredData() {
           "@id": `${siteUrl}/#book-${book.position}`,
         },
       })),
+    },
+    {
+      "@type": "Audiobook",
+      "@id": `${siteUrl}/#audiobook`,
+      name: `${bookTitle} – Audiobook`,
+      url: `${siteUrl}/#audiobook`,
+      image: `${siteUrl}${audiobookCover}`,
+      description:
+        "Forthcoming cinematic audiobook with digitally narrated character voices and immersive sound design.",
+      inLanguage: "en-US",
+      author: { "@id": `${siteUrl}/#author` },
+      isBasedOn: { "@id": `${siteUrl}/#book-1` },
     },
     ...series.map((book) => ({
       "@type": "Book",

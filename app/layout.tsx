@@ -34,6 +34,8 @@ export const metadata: Metadata = {
     "The Shattered Pact",
     "The Fracture of Worlds",
     "The Seam of Gods",
+    "The Wound of Ages",
+    "The Shattered Pact audiobook",
     "epic fantasy books",
     "dark fantasy books",
     "mythic fantasy series",

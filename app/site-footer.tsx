@@ -23,6 +23,7 @@ export default function SiteFooter() {
         </div>
         <nav aria-label="Footer navigation">
           <a href="/#book">The books</a>
+          <a href="/#audiobook">Audiobook</a>
           <a href={goodreadsLink}>Goodreads</a>
           <a href="/#signup">Reader letters</a>
           <a href="/privacy">Privacy</a>

@@ -1212,7 +1212,7 @@ input:focus-visible {
     grid-column: 2;
   }
 }
-@media (max-width: 799px) {
+@media (max-width: 899px) {
   .header-inner {
     min-height: 80px;
   }
@@ -1647,4 +1647,92 @@ input:focus-visible {
   .hero-start .chapter-label {
     font-size: 9px;
   }
+}
+
+/* Release update: a four-volume shelf and the cinematic audiobook preview. */
+.book-shelf {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 30px;
+}
+.shelf-cover {
+  padding-inline: 16px;
+}
+.audiobook-section {
+  border-top: 1px solid #66563c;
+  background:
+    radial-gradient(ellipse at 24% 50%, #72563226, transparent 60%),
+    #141614;
+}
+.audiobook-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  align-items: center;
+  gap: clamp(35px, 7vw, 88px);
+}
+.audiobook-art {
+  max-width: 410px;
+  margin: 0 auto;
+}
+.audiobook-art img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  border: 1px solid #9a7c43;
+  box-shadow: 12px 18px 32px #0009;
+}
+.audiobook-art figcaption {
+  text-align: center;
+  margin-top: 15px;
+}
+.audiobook-copy h2 {
+  margin-block: 12px;
+}
+.audiobook-copy > p:not(.eyebrow):not(.audiobook-status) {
+  line-height: 1.85;
+  margin-bottom: 14px;
+  max-width: 56ch;
+}
+.audiobook-lead {
+  font-family: var(--font-marcellus-sc), Georgia, serif;
+  color: #e1c48d;
+  font-size: 19px;
+}
+.audiobook-status {
+  color: #e1c48d;
+  font-size: 12px;
+  line-height: 1.6;
+  margin: 20px 0;
+}
+.audiobook-status span { margin-right: 9px; }
+.audiobook-preview {
+  border-block: 1px solid #74603c66;
+  padding-block: 16px;
+  margin-bottom: 12px;
+}
+.audiobook-preview audio {
+  display: block;
+  width: 100%;
+  max-width: 430px;
+  margin-block: 12px 8px;
+}
+.audiobook-preview > p:last-child {
+  color: #b7ac96;
+  font-size: 11px;
+  line-height: 1.6;
+}
+@media (min-width: 900px) and (max-width: 1100px) {
+  .saga-nav { gap: 14px; }
+  .saga-nav a { font-size: 10px; }
+}
+@media (max-width: 1050px) {
+  .book-shelf { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 30px; }
+}
+@media (max-width: 799px) {
+  .audiobook-grid { grid-template-columns: 1fr; gap: 32px; }
+  .audiobook-art { max-width: 340px; }
+}
+@media (max-width: 600px) {
+  .book-shelf { grid-template-columns: 1fr; gap: 36px; }
+  .audiobook-art { max-width: 300px; }
 }

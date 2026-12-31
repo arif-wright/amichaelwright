@@ -5,6 +5,7 @@ import { authorName } from "./site-data";
 
 const links = [
   ["The books", "/#book"],
+  ["Audiobook", "/#audiobook"],
   ["Read an excerpt", "/excerpt"],
   ["Reader letters", "/#signup"],
   ["The author", "/#series"],
@@ -29,7 +30,7 @@ export default function SiteHeader() {
     function close() {
       setOpen(false);
     }
-    const desktop = window.matchMedia("(min-width: 800px)");
+    const desktop = window.matchMedia("(min-width: 900px)");
     document.addEventListener("keydown", closeOnEscape);
     document.addEventListener("pointerdown", closeOutside);
     window.addEventListener("popstate", close);

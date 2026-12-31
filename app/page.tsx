@@ -3,8 +3,10 @@ import {
   authorImage,
   authorName,
   bookCover,
-  bookThreeAmazonLink,
-  bookThreeTitle,
+  bookFourAmazonLink,
+  bookFourTitle,
+  audiobookCover,
+  audiobookSample,
   bookTitle,
   excerptParagraphs,
   goodreadsLink,
@@ -94,12 +96,12 @@ export default function Home() {
             <p>
               <span className="eyebrow">From the Wellspring</span>
               <span>
-                Already on the journey? <strong>{bookThreeTitle}</strong>, Book
-                Three, is available now.
+                Already on the journey? <strong>{bookFourTitle}</strong>, Book
+                Four, is available now.
               </span>
             </p>
-            <a href={bookThreeAmazonLink} data-track-event="buy_book_three">
-              Discover Book Three ↗
+            <a href={bookFourAmazonLink} data-track-event="buy_book_four">
+              Discover Book Four ↗
             </a>
           </div>
         </section>
@@ -128,7 +130,7 @@ export default function Home() {
                     <span>
                       {index === 0
                         ? "Start here"
-                        : index === 2
+                        : index === series.length - 1
                           ? "Latest release"
                           : "Continue the journey"}
                     </span>
@@ -214,6 +216,47 @@ export default function Home() {
                   <li key={hook}>{hook}</li>
                 ))}
               </ul>
+            </div>
+          </div>
+        </section>
+        <section
+          id="audiobook"
+          className="audiobook-section section-space"
+          aria-labelledby="audiobook-title"
+        >
+          <div className="content-width audiobook-grid">
+            <figure className="audiobook-art">
+              <img
+                src={audiobookCover}
+                alt="The Shattered Pact audiobook cover"
+                width="1000"
+                height="1000"
+                loading="lazy"
+              />
+              <figcaption className="chapter-label">Book One · Audiobook edition</figcaption>
+            </figure>
+            <div className="audiobook-copy">
+              <p className="eyebrow">Hear the Wellspring</p>
+              <h2 id="audiobook-title">{bookTitle}</h2>
+              <p className="audiobook-lead">A cinematic audiobook experience.</p>
+              <p>
+                Return to Thornmere and hear the beginning of the fracture in a
+                new way. Distinct digital character voices, atmospheric sound
+                design, and immersive effects bring the world of The Wellspring
+                Saga to life.
+              </p>
+              <p className="audiobook-status">
+                <span aria-hidden="true">✦</span> Coming to Spotify · Submitted for review
+              </p>
+              <div className="audiobook-preview">
+                <p className="chapter-label" id="sample-label">Listen to a short sample</p>
+                <audio controls preload="none" aria-labelledby="sample-label">
+                  <source src={audiobookSample} type="audio/mpeg" />
+                  <a href={audiobookSample}>Open the audiobook sample</a>
+                </audio>
+                <p>Approx. 2 minutes 32 seconds · English · Digital narration</p>
+              </div>
+              <a className="text-link" href="/#signup">Get release updates →</a>
             </div>
           </div>
         </section>

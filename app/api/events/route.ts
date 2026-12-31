@@ -9,6 +9,7 @@ const allowedEvents = new Set([
   "buy_book_one",
   "buy_book_two",
   "buy_book_three",
+  "buy_book_four",
   "read_book_one_excerpt",
   "read_book_two_excerpt",
   "newsletter_signup_success",

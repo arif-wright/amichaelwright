@@ -2,22 +2,27 @@ export const siteUrl = "https://amichaelwright.com";
 export const amazonLink = "https://www.amazon.com/dp/B0GXPLPBRY";
 export const bookTwoAmazonLink = "https://a.co/d/08fIgLrx";
 export const bookThreeAmazonLink = "https://a.co/d/0hgvM7v6";
+export const bookFourAmazonLink = "https://www.amazon.com/dp/B0HLM26CJX";
 export const goodreadsLink =
   "https://www.goodreads.com/author/show/69868709.A_Michael_Wright";
 
 export const bookCover = "/images/Book%201.png"; // TODO: Rename/update this path if you change the cover filename in public/images.
 export const bookTwoCover = "/images/Book%202-2.png";
 export const bookThreeCover = "/images/Book%203%20cover.png";
+export const bookFourCover = "/images/the-wound-of-ages-cover.jpg";
+export const audiobookCover = "/images/the-shattered-pact-audiobook.webp";
+export const audiobookSample = "/audio/the-shattered-pact-sample.mp3";
 export const heroImage = "/images/hero.png"; // TODO: Rename/update this path if you change the hero filename in public/images.
 export const authorImage = "/images/author_profile.png";
 
 export const bookTitle = "The Shattered Pact";
 export const bookTwoTitle = "The Fracture of Worlds";
 export const bookThreeTitle = "The Seam of Gods";
+export const bookFourTitle = "The Wound of Ages";
 export const authorName = "A. Michael Wright";
 export const seriesName = "The Wellspring Saga";
 export const siteDescription =
-  "Explore The Wellspring Saga by A. Michael Wright. The Shattered Pact, The Fracture of Worlds, and The Seam of Gods are available now.";
+  "Explore The Wellspring Saga by A. Michael Wright. Discover all four published books, including The Wound of Ages, and the forthcoming cinematic audiobook of The Shattered Pact.";
 
 export const readerHooks = [
   "A survivor marked by something impossible",
@@ -34,7 +39,7 @@ export const readerSignals = [
   },
   {
     title:
-      "Books One, Two, and Three are available now. Continue The Wellspring Saga with The Seam of Gods.",
+      "Books One through Four are available now. Continue The Wellspring Saga with The Wound of Ages.",
     label: seriesName,
   },
 ];
@@ -87,6 +92,22 @@ export const series = [
     formats: ["Kindle", "Paperback"],
     trackEvent: "buy_book_three",
     position: 3,
+  },
+  {
+    label: "Book 4",
+    title: bookFourTitle,
+    description:
+      "The saga continues in The Wound of Ages, the fourth installment of A. Michael Wright's epic dark fantasy series. Follow the fractures deeper into the story begun in The Shattered Pact.",
+    shortDescription:
+      "Book Four of The Wellspring Saga, following The Seam of Gods.",
+    status: "Available now",
+    cover: bookFourCover,
+    link: bookFourAmazonLink,
+    cta: "Buy Book Four",
+    formatNote: "Kindle available on Amazon",
+    formats: ["Kindle"],
+    trackEvent: "buy_book_four",
+    position: 4,
   },
 ];
 

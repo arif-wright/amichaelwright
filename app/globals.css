@@ -1705,6 +1705,9 @@ input:focus-visible {
   margin: 20px 0;
 }
 .audiobook-status span { margin-right: 9px; }
+.audiobook-listen {
+  margin-bottom: 22px;
+}
 .audiobook-preview {
   border-block: 1px solid #74603c66;
   padding-block: 16px;

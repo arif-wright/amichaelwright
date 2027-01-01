@@ -25,15 +25,18 @@ test("all four published books appear in order and have distinct local cover ass
   assert.match(siteDescription, /audiobook/);
 });
 
-test("audiobook assets are local and have deliberate pre-release messaging and a sample", () => {
-  const { audiobookCover, audiobookSample } = catalog();
+test("audiobook assets are local and have verified Spotify release link and a sample", () => {
+  const { audiobookCover, audiobookSample, audiobookSpotifyLink } = catalog();
+  assert.equal(audiobookSpotifyLink, "https://open.spotify.com/show/0xVTobiD5vsjwnwWaPsYnU");
   for (const path of [audiobookCover, audiobookSample]) {
     assert.ok(fs.existsSync("public" + path));
     assert.ok(fs.statSync("public" + path).size > 0);
   }
   const home = fs.readFileSync("app/page.tsx", "utf8");
   assert.match(home, /id="audiobook"/);
-  assert.match(home, /Submitted for review/);
+  assert.match(home, /Now available on Spotify/);
+  assert.match(home, /href=\{audiobookSpotifyLink\}/);
+  assert.doesNotMatch(home, /Submitted for review|Coming to Spotify/);
   assert.match(home, /controls preload="none"/);
-  assert.match(home, /href="\/#signup">Get release updates/);
+  assert.match(home, /href="\/#signup">Get Wellspring updates/);
 });

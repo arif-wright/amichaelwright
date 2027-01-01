@@ -12,6 +12,7 @@ export const bookThreeCover = "/images/Book%203%20cover.png";
 export const bookFourCover = "/images/the-wound-of-ages-cover.jpg";
 export const audiobookCover = "/images/the-shattered-pact-audiobook.webp";
 export const audiobookSample = "/audio/the-shattered-pact-sample.mp3";
+export const audiobookSpotifyLink = "https://open.spotify.com/show/0xVTobiD5vsjwnwWaPsYnU";
 export const heroImage = "/images/hero.png"; // TODO: Rename/update this path if you change the hero filename in public/images.
 export const authorImage = "/images/author_profile.png";
 
@@ -22,7 +23,7 @@ export const bookFourTitle = "The Wound of Ages";
 export const authorName = "A. Michael Wright";
 export const seriesName = "The Wellspring Saga";
 export const siteDescription =
-  "Explore The Wellspring Saga by A. Michael Wright. Discover all four published books, including The Wound of Ages, and the forthcoming cinematic audiobook of The Shattered Pact.";
+  "Explore The Wellspring Saga by A. Michael Wright. Discover all four published books, including The Wound of Ages, and listen to the cinematic audiobook of The Shattered Pact on Spotify.";
 
 export const readerHooks = [
   "A survivor marked by something impossible",

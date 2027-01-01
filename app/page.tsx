@@ -7,6 +7,7 @@ import {
   bookFourTitle,
   audiobookCover,
   audiobookSample,
+  audiobookSpotifyLink,
   bookTitle,
   excerptParagraphs,
   goodreadsLink,
@@ -73,6 +74,7 @@ export default function Home() {
                   <a href={amazonLink} data-track-event="buy_book_one">
                     Paperback ↗
                   </a>
+                  <a href="/#audiobook">Audiobook ↗</a>
                 </div>
               </div>
             </div>
@@ -246,8 +248,11 @@ export default function Home() {
                 Saga to life.
               </p>
               <p className="audiobook-status">
-                <span aria-hidden="true">✦</span> Coming to Spotify · Submitted for review
+                <span aria-hidden="true">✦</span> Now available on Spotify · 21 hours, 49 minutes
               </p>
+              <a className="action-button audiobook-listen" href={audiobookSpotifyLink}>
+                Listen on Spotify <span aria-hidden="true">↗</span>
+              </a>
               <div className="audiobook-preview">
                 <p className="chapter-label" id="sample-label">Listen to a short sample</p>
                 <audio controls preload="none" aria-labelledby="sample-label">
@@ -256,7 +261,7 @@ export default function Home() {
                 </audio>
                 <p>Approx. 2 minutes 32 seconds · English · Digital narration</p>
               </div>
-              <a className="text-link" href="/#signup">Get release updates →</a>
+              <a className="text-link" href="/#signup">Get Wellspring updates →</a>
             </div>
           </div>
         </section>

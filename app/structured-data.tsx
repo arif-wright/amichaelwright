@@ -1,5 +1,6 @@
 import {
   audiobookCover,
+  audiobookSpotifyLink,
   authorImage,
   authorName,
   bookTitle,
@@ -74,7 +75,9 @@ export default function StructuredData() {
       url: `${siteUrl}/#audiobook`,
       image: `${siteUrl}${audiobookCover}`,
       description:
-        "Forthcoming cinematic audiobook with digitally narrated character voices and immersive sound design.",
+        "Cinematic audiobook now available on Spotify, with digitally narrated character voices and immersive sound design.",
+      sameAs: audiobookSpotifyLink,
+      duration: "PT21H49M32S",
       inLanguage: "en-US",
       author: { "@id": `${siteUrl}/#author` },
       isBasedOn: { "@id": `${siteUrl}/#book-1` },
